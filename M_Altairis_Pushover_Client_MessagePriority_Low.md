@@ -18,7 +18,7 @@ public static MessagePriority Low()
 
 #### Return Value
 <a href="T_Altairis_Pushover_Client_MessagePriority">MessagePriority</a>  
-\[Missing &lt;returns&gt; documentation for "M:Altairis.Pushover.Client.MessagePriority.Low"\]
+
 
 ## See Also
 

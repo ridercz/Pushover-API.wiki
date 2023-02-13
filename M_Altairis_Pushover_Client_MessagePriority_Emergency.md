@@ -26,7 +26,7 @@ public static MessagePriority Emergency(
 
 #### Return Value
 <a href="T_Altairis_Pushover_Client_MessagePriority">MessagePriority</a>  
-\[Missing &lt;returns&gt; documentation for "M:Altairis.Pushover.Client.MessagePriority.Emergency(System.TimeSpan,System.TimeSpan,System.Uri,System.String[])"\]
+
 
 ## See Also
 

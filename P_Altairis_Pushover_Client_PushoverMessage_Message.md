@@ -1,8 +1,6 @@
 # Message Property
 
 
-\[Missing &lt;summary&gt; documentation for "P:Altairis.Pushover.Client.PushoverMessage.Message"\]
-
 
 
 ## Definition

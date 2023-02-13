@@ -1,7 +1,7 @@
 # Altairis.Pushover.Client Namespace
 
 
-\[Missing &lt;summary&gt; documentation for "N:Altairis.Pushover.Client"\]
+
 
 
 

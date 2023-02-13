@@ -24,7 +24,7 @@ public Task<PushoverResponse> CancelMessageByReceipt(
 
 #### Return Value
 <a href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1" target="_blank" rel="noopener noreferrer">Task</a>(<a href="T_Altairis_Pushover_Client_PushoverResponse">PushoverResponse</a>)  
-\[Missing &lt;returns&gt; documentation for "M:Altairis.Pushover.Client.PushoverClient.CancelMessageByReceipt(System.String,System.Threading.CancellationToken)"\]
+
 
 ## See Also
 

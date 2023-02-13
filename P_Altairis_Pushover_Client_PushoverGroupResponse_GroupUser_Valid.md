@@ -1,8 +1,6 @@
 # Valid Property
 
 
-\[Missing &lt;summary&gt; documentation for "P:Altairis.Pushover.Client.PushoverGroupResponse.GroupUser.Valid"\]
-
 
 
 ## Definition
